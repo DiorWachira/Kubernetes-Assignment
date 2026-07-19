@@ -1,0 +1,28 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: whoami-green
+  labels:
+    app: whoami
+    track: green
+    kubernetes.courselabs.co: deployments
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: whoami
+      track: green
+  template:
+    metadata:
+      labels:
+        app: whoami
+        track: green
+        version: v2
+        kubernetes.courselabs.co: deployments
+    spec:
+      containers:
+        - name: app
+          image: sixeyed/whoami:24.07
+          env:
+            - name: WHOAMI_NAME
+              value: "v2"

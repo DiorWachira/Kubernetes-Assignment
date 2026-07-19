@@ -1,0 +1,11 @@
+user.crt
+user.key
+tls.crt
+tls.key
+0
+debug.log
+
+# Ignore generated Java/Maven build outputs
+**/target/
+*.class
+*.jar
