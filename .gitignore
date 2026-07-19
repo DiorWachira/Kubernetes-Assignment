@@ -1,11 +1,29 @@
+# Local certificates and keys
 user.crt
 user.key
 tls.crt
 tls.key
-0
-debug.log
 
-# Ignore generated Java/Maven build outputs
+# Logs and temporary files
+*.log
+debug.log
+*.tmp
+*.temp
+
+# OS-specific artifacts
+Thumbs.db
+.DS_Store
+
+# IDE/editor local artifacts
+.vscode/settings.json
+.idea/
+
+# Kubernetes local artifacts
+*.kubeconfig
+kubeconfig
+kubeconfig-*
+
+# Build outputs
 **/target/
 *.class
 *.jar
